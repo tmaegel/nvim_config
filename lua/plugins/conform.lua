@@ -7,7 +7,7 @@ return {
       lua = { "stylua" },
       python = { "ruff_fix", "ruff_format", "ruff_organize_imports" },
       dart = { "dart_format" },
-      go = { "golines", "gofmt" },
+      go = { "gofmt" },
       sh = { "shfmt" },
       javascript = { "prettier" },
       javascriptreact = { "prettier" },
