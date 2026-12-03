@@ -4,7 +4,7 @@ return {
   lazy = false,
   build = ":TSUpdate",
   config = function()
-    require("nvim-treesitter").install {
+    local treesitter_modules = {
       "bash",
       "css",
       "dart",
@@ -29,10 +29,11 @@ return {
       "vim",
       "yaml",
     }
+    require("nvim-treesitter").install { treesitter_modules }
 
     -- Enable highlighting
     vim.api.nvim_create_autocmd("FileType", {
-      pattern = { "<filetype>" },
+      pattern = treesitter_modules,
       callback = function()
         vim.treesitter.start()
       end,
