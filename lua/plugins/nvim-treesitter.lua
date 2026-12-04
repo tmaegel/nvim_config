@@ -29,7 +29,7 @@ return {
       "vim",
       "yaml",
     }
-    require("nvim-treesitter").install { treesitter_modules }
+    require("nvim-treesitter").install(treesitter_modules)
 
     -- Enable highlighting
     vim.api.nvim_create_autocmd("FileType", {
