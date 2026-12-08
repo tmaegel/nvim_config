@@ -37,6 +37,13 @@ return {
         args = { "format", "$FILENAME" },
         stdin = false,
       },
+      -- Run `golines` only if a `.golines` dotfile exists
+      golines = {
+        cwd = function()
+          require("conform.util").root_file { ".golines" }
+        end,
+        require_cwd = true,
+      },
       shfmt = {
         prepend_args = { "-i", "2", "-s", "-bn", "-ci", "-sr" },
       },
